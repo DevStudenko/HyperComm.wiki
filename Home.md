@@ -1,6 +1,6 @@
 # Welcome to HyperComm!
 
-## Features List
+## 📝Features List
 Explore the extensive list of features essential for our outstanding minimum viable product, designed to deliver an exceptional user experience.
 
 ## 💡 Database Schema

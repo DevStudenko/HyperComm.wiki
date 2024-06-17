@@ -9,6 +9,6 @@ Dive into the comprehensive schema of our robust PostgreSQL database, the core s
 ## 📚[User Stories ](https://github.com/DevStudenko/HyperComm/wiki/User-Stories)
 Engage with detailed user stories that vividly outline each feature's development journey, complete with specific acceptance criteria to ensure quality.
 
-## 🔗 API Routes
+## 🔗 [API Docs](https://github.com/DevStudenko/HyperComm/wiki/API-Docs)
 Navigate through our carefully crafted API routes, providing JSON data to ensure smooth and efficient communication between the frontend and backend
 

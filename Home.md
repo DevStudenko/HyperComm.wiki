@@ -1,6 +1,6 @@
 # Welcome to HyperComm!
 
-## 📝Features List
+## 📝[Feature List ](https://github.com/DevStudenko/HyperComm/wiki/Features-List)
 Explore the extensive list of features essential for our outstanding minimum viable product, designed to deliver an exceptional user experience.
 
 ## 💡 Database Schema

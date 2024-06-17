@@ -3,7 +3,7 @@
 ## 📝[Feature List ](https://github.com/DevStudenko/HyperComm/wiki/Features-List)
 Explore the extensive list of features essential for our outstanding minimum viable product, designed to deliver an exceptional user experience.
 
-## 💡 Database Schema
+## 💡[Database Schema ](https://github.com/DevStudenko/HyperComm/wiki/Database-Schema)
 Dive into the comprehensive schema of our robust PostgreSQL database, the core structure supporting all of HyperComm's operations.
 
 ## 📚 User Stories
